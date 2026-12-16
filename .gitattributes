@@ -1,0 +1,3 @@
+public/detector/weights* binary
+*.wasm binary
+*.traineddata binary
